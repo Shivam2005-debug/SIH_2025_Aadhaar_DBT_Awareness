@@ -1,0 +1,11 @@
+flask
+python-dotenv
+google-generativeai
+twilio
+SpeechRecognition
+requests
+langdetect
+soundfile
+numpy
+gunicorn
+
