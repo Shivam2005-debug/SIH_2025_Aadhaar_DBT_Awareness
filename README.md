@@ -10,7 +10,7 @@
 
 ## 👤 Author
 
-**Laboneey Dhanure**  
+**Shivam Wangikar**  
 B.Tech CSE (Artificial Intelligence), VIIT Pune  
 Smart India Hackathon 2025 – Grand Finalist & Runner-Up
 
